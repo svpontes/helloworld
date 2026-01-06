@@ -1,0 +1,33 @@
+/* Corpo da página */
+body {
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #b30e74, #770271);
+  color: white;
+}
+
+/* Header */
+header h1 {
+  margin-bottom: 30px;
+}
+
+/* Bloco Hello World */
+.hello-container {
+  background-color: #ffffff;
+  color: #b30e74;
+  padding: 40px 60px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  text-align: center;
+}
+
+/* Texto Hello World */
+.hello-text {
+  font-size: 3.5rem;
+  font-weight: bold;
+}
